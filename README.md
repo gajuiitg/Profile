@@ -743,6 +743,27 @@
                         </a>
                     </div>
                 </div>
+                <!-- Hydrocarbon leak study -->
+                <div class="tool-card fade-in fade-in-delay-3">
+                    <div class="tool-header">
+                        <div class="tool-icon red">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="tool-name">Hydrocarbon leak study</div>
+                    </div>
+                    <div class="tool-desc">
+                        Liquid leak rate & hydrocarbon area — Pipeline, Tank and Vessel.
+                    </div>
+                    <div class="tool-footer">
+                        <div class="tool-tags">
+                            <span class="tool-tag">Leak-Study</span>
+            
+                        </div>
+                        <a href="https://gajuiitg.github.io/-leak-study/" target="_blank" class="launch-btn">
+                            Launch <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
 
