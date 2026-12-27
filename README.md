@@ -764,6 +764,27 @@
                         </a>
                     </div>
                 </div>
+                <!-- Control Valve Tuning -->
+                <div class="tool-card fade-in fade-in-delay-4">
+                    <div class="tool-header">
+                        <div class="tool-icon green">
+                            <i class="fas fa-sliders-h"></i>
+                        </div>
+                        <div class="tool-name">Control Valve Tuning</div>
+                    </div>
+                    <div class="tool-desc">
+                        Analyze current control-loop and valve condition using historian trends, step tests and valve signatures. Assess cycling, PID tuning, deadband and stiction.
+                    </div>
+                    <div class="tool-footer">
+                        <div class="tool-tags">
+                            <span class="tool-tag">PID Tuning</span>
+                            <span class="tool-tag">Valve Analysis</span>
+                        </div>
+                        <a href="https://gajuiitg.github.io/Control-Valve-Tuning/" target="_blank" class="launch-btn" rel="noopener noreferrer">
+                            Launch <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
 
