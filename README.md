@@ -792,13 +792,17 @@
         <div class="footer fade-in fade-in-delay-5">
             <div class="footer-top">Gajanand Yadav</div>
             <div class="footer-contact">
-                <a href="mailto:gajanandiitg@gmail.com">
+                <a href="mailto:gajanandiitg@gmail.com" target="_self">
                     <i class="fas fa-envelope"></i>
                     gajanandiitg@gmail.com
                 </a>
-                <a href="tel:+918369354472">
+                <a href="tel:+918369354472" target="_self">
                     <i class="fas fa-phone-alt"></i>
                     +91 8369354472
+                </a>
+                <a href="https://wa.me/919085935790" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp: +91 90859 35790
                 </a>
                 <span>
                     <i class="fas fa-map-marker-alt"></i>
